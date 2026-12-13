@@ -67,13 +67,9 @@ export default function UserCard({ user, onView, onPromote }: UserCardProps) {
 
         <div className="flex gap-2 mt-2">
           <Link
-            href={`/hr-dashboard/employee/${user.id}`}
+            href={`/employee/${user.id}`}
             className="px-3.5 py-2 bg-indigo-600 text-white text-sm rounded-lg hover:bg-indigo-700 transition-colors"
-            onClick={(e) => {
-              e.preventDefault()
-              onView(user)
-              window.location.href = `/hr-dashboard/employee/${user.id}`
-            }}
+            onClick={() => onView(user)}
           >
             View
           </Link>
